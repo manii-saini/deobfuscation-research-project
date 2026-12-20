@@ -1,0 +1,43 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><title>Master Deobfuscation Report</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',monospace;background:#0d1117;
+     color:#c9d1d9;padding:28px;line-height:1.5}
+h1{color:#58a6ff;font-size:1.6em;margin-bottom:4px}
+h2{color:#79c0ff;font-size:1em;margin:22px 0 8px;
+   border-bottom:1px solid #30363d;padding-bottom:4px}
+h3{color:#8b949e;font-size:.88em;margin:14px 0 6px}
+.meta{color:#8b949e;font-size:.82em;margin-bottom:20px}
+.arch{background:#161b22;border:1px solid #30363d;border-radius:6px;
+      padding:14px;margin-bottom:18px;font-size:.8em;color:#8b949e}
+.arch strong{color:#58a6ff}
+.arch .arrow{color:#3fb950;font-size:.9em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));
+      gap:10px;margin:12px 0}
+.card{background:#161b22;border:1px solid #30363d;border-radius:6px;
+      padding:14px;text-align:center}
+.val{font-size:1.7em;font-weight:bold;color:#4ec9b0}
+.lbl{font-size:.72em;color:#8b949e;margin-top:3px}
+.ok  .val{color:#3fb950} .warn .val{color:#f0883e}
+.bad .val{color:#f85149} .neu  .val{color:#8b949e}
+table{width:100%;border-collapse:collapse;font-size:.78em;margin-bottom:14px}
+th{background:#21262d;color:#8b949e;padding:7px;text-align:left;
+   position:sticky;top:0;z-index:1}
+td{padding:5px 7px;border-bottom:1px solid #21262d;
+   max-width:360px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+tr:hover td{background:#161b22}
+.sec{background:#161b22;border:1px solid #30363d;border-radius:6px;
+     padding:14px;margin-bottom:14px}
+.note{color:#8b949e;font-size:.8em;margin-bottom:8px}
+.box-ok{background:#2ea04318;border:1px solid #3fb950;
+        border-radius:5px;padding:10px;margin:10px 0}
+.box-warn{background:#da363318;border:1px solid #f85149;
+          border-radius:5px;padding:10px;margin:10px 0}
+a{color:#58a6ff;text-decoration:none}
+a:hover{text-decoration:underline}
+.tag{display:inline-block;padding:1px 6px;border-radius:3px;
+     font-size:.72em;margin-left:4px;vertical-align:middle}
+.tag-ollvm{background:#1f6feb22;border:1px solid #1f6feb;color:#58a6ff}
+.tag-tigress{background:#8957e522;border:1px solid #8957e5;color:#bc8cff}
+.tag-appguard{background:#2ea04322;border:1px solid #3fb950;color:#3fb950}
+.tag-r8{background:#da363322;border:1px solid #f85149;color:#f85149}
+</style></head><body><h1>Master Deobfuscation Report</h1><div class='meta'>Generated: 2026-12-03 15:57:41 &nbsp;|&nbsp; Total time: <strong>6.0s</strong> &nbsp;|&nbsp; APKs: <strong>1</strong> &nbsp;|&nbsp; Groups: <strong>1</strong></div><div class='arch'><strong>Pipeline Architecture:</strong><br>Raw APK <span class='arrow'>→</span> <strong>[Stage 1]</strong> Androguard: DEX parse + CFG build <span class='arrow'>→</span> <strong>[Stage 2]</strong> Z3 SMT: opaque predicates + string encryption <span class='arrow'>→</span> <strong>[Stage 3]</strong> Triton+LIEF: ARM64 symbolic execution <span class='arrow'>→</span> <strong>[Stage 4]</strong> OLLVM MBA patterns <span class='arrow'>→</span> <strong>[Stage 5]</strong> Z3 unknown patterns <span class='arrow'>→</span> Conservatively rebuilt APK + HTML Report</div><div class='grid'><div class='card'><div class='val'>1</div><div class='lbl'>APKs Processed</div></div><div class='card'><div class='val'>1</div><div class='lbl'>Groups</div></div><div class='card'><div class='val'>18</div><div class='lbl'>Total Methods Scanned</div></div><div class='card'><div class='val'>5</div><div class='lbl'>Methods Selected (Deep Z3)</div></div><div class='card'><div class='val'>27.78%</div><div class='lbl'>Avg Selection %</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Java Opaque Predicates</div></div><div class='card'><div class='val'>4</div><div class='lbl'>Java MBA Simplified</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Java Strings Decrypted</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Java CFF Methods</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Native Opaque Predicates</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Native MBA Patterns</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Native Patches</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Native Novel Patterns</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Applied Patches</div></div><div class='card'><div class='val'>0</div><div class='lbl'>APKs Rebuilt</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Detection-only APKs</div></div><div class='card'><div class='val'>0</div><div class='lbl'>.so Files Analysed</div></div><div class='card'><div class='val'>0</div><div class='lbl'>.so LIEF-Patched</div></div><div class='card'><div class='val'>0</div><div class='lbl'>Unsupported ABI .so</div></div><div class='card'><div class='val'>22.2%</div><div class='lbl'>Avg Det. Rate Before</div></div><div class='card'><div class='val'>n/a (n=0)</div><div class='lbl'>Avg Det. Rate After</div></div><div class='card'><div class='val'>n/a (n=0)</div><div class='lbl'>Avg Rate Reduction</div></div><div class='card'><div class='val'>n/a (n=0)</div><div class='lbl'>Avg Node Reduction</div></div><div class='card'><div class='val'>n/a (n=0)</div><div class='lbl'>Avg Edge Reduction</div></div><div class='card'><div class='val'>n/a (n=0)</div><div class='lbl'>Avg CC Reduction</div></div><div class='card'><div class='val'>6s</div><div class='lbl'>Total Time</div></div></div><div class='box-warn' style='margin:8px 0'>&#9888; Unavailable after-metrics are excluded from averages and shown as n/a. They are not reported as zero.</div><h2>Results per APK</h2><table><tr><th>APK / Group</th><th>Time</th><th>Detection</th><th>Rebuild</th><th>Applied</th><th>Native</th><th>Scanned</th><th>Selected%</th><th>Opaque</th><th>MBA</th><th>Strings</th><th>CFF</th><th>Novel</th><th>Score</th><th>Det% Before</th><th>Det% After</th><th>Det% Red.</th><th>Node Red%</th><th>Edge Red%</th><th>CC Red%</th><th>Rebuilt</th></tr><tr><td><a href='MBA_Test_Drone/MBA_Test_Drone_report.html'>MBA_Test_Drone</a><br><span style='color:#8b949e;font-size:.8em'>unlabeled</span></td><td>5.9s</td><td>detected</td><td>rebuild_failed</td><td>0</td><td>no_native_libs</td><td>18</td><td>27.78%</td><td>0</td><td>4</td><td>0</td><td>0</td><td>0</td><td><strong>4</strong></td><td style='color:#f0883e'>22.22%</td><td style='color:#8b949e'>n/a</td><td style='color:#8b949e'>n/a</td><td style='color:#8b949e'>n/a</td><td style='color:#8b949e'>n/a</td><td style='color:#8b949e'>n/a</td><td style='color:#f85149'>NO</td></tr></table></body></html>

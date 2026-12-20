@@ -1,0 +1,16 @@
+{
+  "Lcom/research/mbatest/MbaTestDrone;->mbaAddBranchGuarded": [
+    {
+      "type": "mba_src",
+      "original": "(p2 | p3) + (p2 & p3)",
+      "simplified": "(p2 + p3)"
+    }
+  ],
+  "Lcom/research/mbatest/MbaTestDrone;->mbaAddLiteralNeutral": [
+    {
+      "type": "mba_src",
+      "original": "p5 ^ 0",
+      "simplified": "p5"
+    }
+  ]
+}

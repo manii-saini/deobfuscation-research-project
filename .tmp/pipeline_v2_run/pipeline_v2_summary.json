@@ -1,0 +1,95 @@
+{
+  "apk": "C:\\Users\\manish saini\\Desktop\\APK\\MBA_Test_Drone.apk",
+  "apk_sha256_not_computed_by_pipeline": true,
+  "pipeline_file": "C:\\Users\\manish saini\\Desktop\\APK\\run_pipeline_FINAL_v2.py",
+  "screening": {
+    "total_scanned": 18,
+    "suspicious_count": 4,
+    "selected_count": 4,
+    "selection_pct": 22.22,
+    "avg_score": 1.72,
+    "max_score": 9,
+    "score_histogram": {
+      "0-4": 15,
+      "5-9": 3
+    }
+  },
+  "total_methods": 18,
+  "methods_with_obfuscation": 3,
+  "detection_rate_pct": 16.67,
+  "obf_methods": [
+    "Lcom/research/mbatest/MbaTestDrone;->mbaAddBranchGuarded",
+    "Lcom/research/mbatest/MbaTestDrone;->mbaAddLiteralNeutral",
+    "Lcom/research/mbatest/MbaTestDrone;->runAll"
+  ],
+  "patched_methods": 2,
+  "patches": {
+    "Lcom/research/mbatest/MbaTestDrone;->mbaAddBranchGuarded": [
+      {
+        "type": "mba_src",
+        "original": "(p2 | p3) + (p2 & p3)",
+        "simplified": "(p2 + p3)"
+      }
+    ],
+    "Lcom/research/mbatest/MbaTestDrone;->mbaAddLiteralNeutral": [
+      {
+        "type": "mba_src",
+        "original": "p5 ^ 0",
+        "simplified": "p5"
+      }
+    ]
+  },
+  "opaque": [],
+  "mba": [
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->mbaAddBranchGuarded",
+      "layer": "DEX",
+      "obfuscator": "OLLVM",
+      "pattern": "OLLVM_add_or_and",
+      "description": "x+y  \u2190  (x|y) + (x&y)",
+      "original": "(p2 | p3) + (p2 & p3)",
+      "simplified": "(p2 + p3)",
+      "z3_proof": "Z3 ForAll[x,y]: \u2203(obf\u2260simp) is UNSAT \u2192 universally equivalent, no counterexample exists",
+      "z3_verified": true
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->mbaAddLiteralNeutral",
+      "layer": "DEX",
+      "obfuscator": "ProGuard/R8",
+      "pattern": "R8_xor_zero",
+      "description": "x  \u2190  x ^ 0",
+      "original": "p5 ^ 0",
+      "simplified": "p5",
+      "z3_proof": "Z3 ForAll[x,y]: \u2203(obf\u2260simp) is UNSAT \u2192 universally equivalent, no counterexample exists",
+      "z3_verified": true
+    }
+  ],
+  "strings": [],
+  "cff": [
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->runAll",
+      "dispatcher_edges": 2,
+      "convergence_edges": 5,
+      "total_blocks": 15,
+      "fold_status": "runtime_dispatch_detect_only",
+      "z3_proof": "Z3 SAT: dispatcher(out_deg=2\u22652) \u2227 convergence(in_deg=5\u22652) \u2227 blocks=15\u22655 \u2192 CFF confirmed. Dispatch index is not a compile-time constant (caller/runtime-determined) \u2014 structural folding not sound; reported as detection only."
+    }
+  ],
+  "errors": [],
+  "diagnostics": {
+    "methods_with_source": 18,
+    "methods_no_source": 0,
+    "methods_with_consts": 1,
+    "if_instructions_seen": 9,
+    "fill_array_found": 0,
+    "xor_bytecode_found": 0
+  },
+  "score_breakdown": {
+    "opaque": 0,
+    "mba": 2,
+    "strings": 0,
+    "cff": 1,
+    "novel_native": 0,
+    "total_pipeline_score": 3
+  }
+}

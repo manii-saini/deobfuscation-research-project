@@ -1,0 +1,52 @@
+{
+  "mbaAddBasic": {
+    "z3_result": "unsat",
+    "proved_universally_equivalent": true,
+    "obfuscated": "(x ^ y) + (x & y)*2",
+    "original": "x + y",
+    "bits": 32
+  },
+  "mbaComposed": {
+    "z3_result": "unsat",
+    "proved_universally_equivalent": true,
+    "obfuscated": "~~(((((((((x ^ 0 | 0) & ((y | 0) ^ 0) & 4294967295) << 1) +\n        ((x ^ 0 | 0) ^ (y | 0) ^ 0) ^\n        0 |\n        0) &\n       4294967295) <<\n      0) >>\n     0) >>\n    0) -\n   0)",
+    "original": "x + y",
+    "bits": 32
+  },
+  "mbaAddLiteralNeutral": {
+    "z3_result": "unsat",
+    "proved_universally_equivalent": true,
+    "obfuscated": "~~((((x ^ 0 | 0) ^ (y | 0) ^ 0) +\n    ((x ^ 0 | 0) & ((y | 0) ^ 0) & 4294967295)*2 ^\n    0 |\n    0) &\n   4294967295) +\n0",
+    "original": "x + y",
+    "bits": 32
+  },
+  "mbaAddBranchGuarded_else_or_and": {
+    "z3_result": "unsat",
+    "proved_universally_equivalent": true,
+    "obfuscated": "(x | y) + (x & y)",
+    "original": "x + y",
+    "bits": 32
+  },
+  "mbaAddBranchGuarded_if_xor_and": {
+    "z3_result": "unsat",
+    "proved_universally_equivalent": true,
+    "obfuscated": "(x ^ y) + (x & y)*2",
+    "original": "x + y",
+    "bits": 32
+  },
+  "mbaAddBranchGuarded_whole": {
+    "z3_result": "unsat",
+    "proved_universally_equivalent": true,
+    "obfuscated": "If(flag, (x ^ y) + (x & y)*2, (x | y) + (x & y))",
+    "original": "x + y",
+    "bits": 32
+  },
+  "guardedAdd_wrapper": {
+    "z3_result": "unsat",
+    "proved_universally_equivalent": true,
+    "obfuscated": "If(flag,\n   ~~(((((((((x ^ 0 | 0) & ((y | 0) ^ 0) & 4294967295) << 1) +\n           ((x ^ 0 | 0) ^ (y | 0) ^ 0) ^\n           0 |\n           0) &\n          4294967295) <<\n         0) >>\n        0) >>\n       0) -\n      0),\n   (x ^ y) + (x & y)*2)",
+    "original": "x + y",
+    "bits": 32,
+    "note": "dispatcher is not itself an MBA expression; proof is compositional"
+  }
+}

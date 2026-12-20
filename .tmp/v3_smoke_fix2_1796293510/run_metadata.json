@@ -1,0 +1,81 @@
+{
+  "run_id": "20261203_155510",
+  "code_version": "v3-research-conservative-1",
+  "config_hash": "ca3dd6e8b970ee54e0675d4adda245c849abe8e5c89c1bbde43cb2c0ecee511e",
+  "started_at": "2026-12-03T15:55:11",
+  "finished_at": "2026-12-03T15:55:17",
+  "elapsed_sec": 6.562,
+  "python_version": "3.13.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tools": {
+    "java": {
+      "path": "",
+      "version": ""
+    },
+    "apktool": {
+      "path": "",
+      "version": ""
+    },
+    "zipalign": {
+      "path": "",
+      "version": ""
+    },
+    "apksigner": {
+      "path": "",
+      "version": ""
+    },
+    "keytool": {
+      "path": "",
+      "version": ""
+    },
+    "androguard": "4.1.3",
+    "z3-solver": "4.15.4.0",
+    "z3": "",
+    "lief": "",
+    "triton": "",
+    "pyelftools": ""
+  },
+  "paths": {
+    "input_dir": "C:\\Users\\manish saini\\Desktop\\APK",
+    "output_dir": "C:\\Users\\manish saini\\Desktop\\APK\\.tmp\\v3_smoke_fix2_1796293510",
+    "db": "C:\\Users\\manish saini\\Desktop\\APK\\.tmp\\v3_smoke_fix2_1796293510\\pipeline_progress.db",
+    "manifest": ""
+  },
+  "manifest": {
+    "group_column": "group",
+    "lookup_keys": 0
+  },
+  "apk_count": 1,
+  "processed_count": 1,
+  "status_counts": {
+    "detection_only": 1
+  },
+  "config": {
+    "input_dir": "C:\\Users\\manish saini\\Desktop\\APK",
+    "output_dir": "C:\\Users\\manish saini\\Desktop\\APK\\.tmp\\v3_smoke_fix2_1796293510",
+    "db": "C:\\Users\\manish saini\\Desktop\\APK\\.tmp\\v3_smoke_fix2_1796293510\\pipeline_progress.db",
+    "manifest": "",
+    "group_column": "group",
+    "run_id": "20261203_155510",
+    "resume": false,
+    "force": true,
+    "no_rebuild": true,
+    "limit": 1,
+    "log_file": "",
+    "suspicion_score_threshold": 4,
+    "max_deep_analysis_methods": 6000,
+    "max_so_files": 5,
+    "max_so_funcs": 10,
+    "max_so_steps": 300,
+    "code_version": "v3-research-conservative-1",
+    "config_hash": "ca3dd6e8b970ee54e0675d4adda245c849abe8e5c89c1bbde43cb2c0ecee511e"
+  },
+  "inputs": [
+    {
+      "path": "C:\\Users\\manish saini\\Desktop\\APK\\MBA_Test_Drone.apk",
+      "name": "MBA_Test_Drone.apk",
+      "sha256": "d5d87bb8674f5ad2d9aa575f973c6d9578e419994521f9a1fc07f9bd303f30d2",
+      "size": 16505
+    }
+  ]
+}

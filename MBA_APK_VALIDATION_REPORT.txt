@@ -1,0 +1,338 @@
+MBA TEST DRONE - APK VALIDATION REPORT
+==============================================================================
+Generated: 2026-12-02 (UTC)
+Validation environment: WSL2 Ubuntu 26.04, Temurin JDK 17.0.21.1+2,
+Android SDK platform 35, build-tools 35.0.0, Androguard 4.1.4,
+JADX 1.5.1, dexdump 35.0.0, Android Emulator 37.3.10.
+
+IMPORTANT PIPELINE NOTICE
+------------------------------------------------------------------------------
+The requested pipeline file "run_pipeline_FINAL_v3_corrected.py" was NOT
+present in the workspace, Desktop, Downloads, Documents, home directory,
+or git history at build time. Therefore the exact MBA catalogue, DEX
+screening thresholds, AST matching rules, method-level suspiciousness
+formula, and final APK-level score could not be executed.
+
+NO PIPELINE SCORE IS INVENTED OR CLAIMED IN THIS REPORT. Sections 7 and 8
+provide the real, measured DEX opcode features only. The absence of the
+script is the sole reason pipeline scores are marked NOT COMPUTED.
+
+1. APK IDENTITY
+------------------------------------------------------------------------------
+APK file name       : MBA_Test_Drone.apk
+Package name        : com.research.mbatest
+Version name/code   : 1.0 / 1
+APK size            : 16505 bytes
+APK SHA-256         : d5d87bb8674f5ad2d9aa575f973c6d9578e419994521f9a1fc07f9bd303f30d2
+App name            : MBA Test Drone
+minSdk / targetSdk  : 23 / 35 (compileSdk 35)
+Language            : Java
+Build system        : Gradle 8.7, Android Gradle Plugin 8.5.2
+Build type          : debug, minifyEnabled=false, shrinkResources=false
+Signing             : debug APK signature (apksigner verified separately)
+
+2. DEX FILE DETAILS
+------------------------------------------------------------------------------
+APK contains two DEX files (multidex layout produced by AGP/D8):
+  classes.dex: size=1836 bytes, sha256=063a1b92a8be14ba8746b2b7758c6404f676c7e7cd7af0bd8b4e148d1639d1dc
+  classes2.dex: size=4776 bytes, sha256=ba5b089b360c4f0d313b4a647781971f9ab92f3f87516e4fb1ab6a10eb66362c
+
+  classes.dex  : DEX version 035; 5 classes, 5 methods (generated R classes).
+  classes2.dex : DEX version 035; 2 classes, 13 methods:
+                 Lcom/research/mbatest/MainActivity;
+                 Lcom/research/mbatest/MbaTestDrone;
+
+3. MBA METHODS INCLUDED
+------------------------------------------------------------------------------
+All methods below are public/static in com.research.mbatest.MbaTestDrone.
+  mbaAddBasic(II)I            : (x ^ y) + 2 * (x & y)
+  mbaComposed(II)I            : composed x+y identity with neutral
+                                XOR/OR/AND/NOT/shift/subtract operations
+  mbaAddLiteralNeutral(II)I   : literal-neutral variant of the same identity
+  cleanAdd(II)I               : x + y (clean control)
+  guardedAdd(IIZ)I            : conditional dispatcher to MBA methods
+  mbaAddBranchGuarded(IIZ)I   : MBA expression on both sides of if/else
+  runAll(II)Ljava/lang/String; : calls all of the above with 11 input cases
+
+Input cases include positive values, negative values, zero, Integer.MAX_VALUE,
+Integer.MIN_VALUE, 0x7FFFFFFF+1 overflow, 0x5A5A5A5A/0xA5A5A5A5, and
+0x40000000+0x40000000. Runtime-derived x/y are supplied by MainActivity.
+
+4. ACTUAL DEX INSTRUCTIONS (from dexdump -d classes2.dex)
+------------------------------------------------------------------------------
+Instruction mnemonics are exactly as emitted by D8 in the final APK.
+All arithmetic is 32-bit int (Dalvik -int opcodes).
+
+--- mbaAddBasic(I I)I ---
+instruction count : 5
+opcode families   : ADD=1, AND=1, MUL=1, XOR=1
+conditional branch: False
+reachable         : True
+  xor-int v0, v2, v3
+  and-int v1, v2, v3
+  mul-int/lit8 v1, v1, 2
+  add-int/2addr v0, v1
+  return v0
+
+--- mbaComposed(I I)I ---
+instruction count : 21
+opcode families   : ADD=1, AND=3, NOT=2, OR=3, SHL=2, SHR=1, SUB=1, USHR=1, XOR=4
+conditional branch: False
+reachable         : True
+  sget v0, Lcom/research/mbatest/MbaTestDrone;->sZero I
+  sget v1, Lcom/research/mbatest/MbaTestDrone;->sOnes I
+  xor-int v2, v9, v0
+  or-int/2addr v2, v0
+  or-int v3, v10, v0
+  xor-int/2addr v3, v0
+  xor-int v4, v2, v3
+  and-int v5, v2, v3
+  and-int/2addr v5, v1
+  shl-int/lit8 v6, v5, 1
+  add-int/2addr v6, v4
+  xor-int v7, v6, v0
+  or-int/2addr v7, v0
+  and-int/2addr v7, v1
+  shl-int/2addr v7, v0
+  shr-int/2addr v7, v0
+  ushr-int/2addr v7, v0
+  sub-int/2addr v7, v0
+  not-int v8, v7
+  not-int v7, v8
+  return v7
+
+--- mbaAddLiteralNeutral(I I)I ---
+instruction count : 16
+opcode families   : ADD=2, AND=3, MUL=1, NOT=2, OR=3, XOR=4
+conditional branch: False
+reachable         : True
+  xor-int/lit8 v0, v5, 0
+  or-int/lit8 v0, v0, 0
+  or-int/lit8 v1, v6, 0
+  xor-int/lit8 v1, v1, 0
+  xor-int v2, v0, v1
+  and-int v3, v0, v1
+  and-int/lit8 v3, v3, -1
+  mul-int/lit8 v3, v3, 2
+  add-int/2addr v2, v3
+  xor-int/lit8 v3, v2, 0
+  or-int/lit8 v3, v3, 0
+  and-int/lit8 v3, v3, -1
+  not-int v4, v3
+  not-int v3, v4
+  add-int/lit8 v4, v3, 0
+  return v4
+
+--- cleanAdd(I I)I ---
+instruction count : 2
+opcode families   : ADD=1
+conditional branch: False
+reachable         : True
+  add-int v0, v1, v2
+  return v0
+
+--- guardedAdd(I I Z)I ---
+instruction count : 7
+opcode families   : BRANCH=1, INVOKE=2
+conditional branch: True
+reachable         : True
+  if-eqz v3, +007h
+  invoke-static v1, v2, Lcom/research/mbatest/MbaTestDrone;->mbaComposed(I I)I
+  move-result v0
+  return v0
+  invoke-static v1, v2, Lcom/research/mbatest/MbaTestDrone;->mbaAddBasic(I I)I
+  move-result v0
+  return v0
+
+--- mbaAddBranchGuarded(I I Z)I ---
+instruction count : 10
+opcode families   : ADD=2, AND=2, BRANCH=1, MUL=1, OR=1, XOR=1
+conditional branch: True
+reachable         : True
+  if-eqz v4, +00ah
+  xor-int v0, v2, v3
+  and-int v1, v2, v3
+  mul-int/lit8 v1, v1, 2
+  add-int/2addr v0, v1
+  goto +6h
+  or-int v0, v2, v3
+  and-int v1, v2, v3
+  add-int/2addr v0, v1
+  return v0
+
+--- runAll(I I)Ljava/lang/String; ---
+instruction count : 222
+opcode families   : ADD=1, AND=2, BRANCH=8, INVOKE=54, XOR=6
+conditional branch: True
+reachable         : True
+call sites involving target methods (actual invoke-static instructions):
+  invoke-static v10, v11, Lcom/research/mbatest/MbaTestDrone;->mbaAddBasic(I I)I
+  invoke-static v10, v11, Lcom/research/mbatest/MbaTestDrone;->mbaComposed(I I)I
+  invoke-static v10, v11, Lcom/research/mbatest/MbaTestDrone;->mbaAddLiteralNeutral(I I)I
+  invoke-static v10, v11, Lcom/research/mbatest/MbaTestDrone;->cleanAdd(I I)I
+  invoke-static v10, v11, v3, Lcom/research/mbatest/MbaTestDrone;->guardedAdd(I I Z)I
+  invoke-static v10, v11, v4, Lcom/research/mbatest/MbaTestDrone;->mbaAddBranchGuarded(I I Z)I
+(full runAll body is 222 instructions; omitted here for readability)
+
+4b. JADX 1.5.1 DECOMPILATION CHECK (source-level forms recovered)
+------------------------------------------------------------------------------
+JADX recovered the following from the final APK:
+  mbaAddBasic:            return (x ^ y) + ((x & y) * 2);
+  mbaComposed:            int a = (x ^ z) | z;
+                          int b = (y | z) ^ z;
+                          int q = a & b & m;
+                          int s = (q << 1) + p;
+                          ... ((t & m) << z) >> z) >>> z) - z ...
+  mbaAddLiteralNeutral:   int p = (x ^ 0) | 0;
+                          int q = (y | 0) ^ 0;
+                          int s = (p ^ q) + ((p & q & (-1)) * 2);
+                          return (~(~(t & (-1)))) + 0;
+  mbaAddBranchGuarded:    if (flag) r = (x ^ y) + ((x & y) * 2);
+                          else r2 + (x & y) after int r2 = x | y;
+  cleanAdd:               return x + y;
+This confirms the MBA expressions were not folded away by javac/D8.
+
+5. REACHABILITY CONFIRMATION
+------------------------------------------------------------------------------
+Static call path found in the actual DEX xrefs and invoke instructions:
+  AndroidManifest launcher activity
+    -> Lcom/research/mbatest/MainActivity;.onCreate(Landroid/os/Bundle;)V
+    -> Lcom/research/mbatest/MbaTestDrone;.runAll(II)Ljava/lang/String;
+    -> mbaAddBasic, mbaComposed, mbaAddLiteralNeutral, cleanAdd,
+       guardedAdd, mbaAddBranchGuarded
+  guardedAdd -> mbaComposed / mbaAddBasic
+  MainActivity.onCreate actual call:
+    invoke-static {v2, v3}, Lcom/research/mbatest/MbaTestDrone;->runAll(I I)Ljava/lang/String;
+
+All seven target methods are reachable from MainActivity.onCreate, which is
+the exported MAIN/LAUNCHER entry point. The APK was built without shrinking
+and with explicit ProGuard keep rules for both application classes.
+
+6. INSTALL AND LAUNCH RESULTS (real emulator, not assumed)
+------------------------------------------------------------------------------
+Device: Android 15 / API 35 / x86_64, model sdk_gphone64_x86_64,
+        headless emulator (software TCG because WSL KVM access was denied).
+Install command : adb install -r MBA_Test_Drone.apk
+Install result  : Success
+Package present : package:com.research.mbatest
+Launch command  : adb shell am start -W -n com.research.mbatest/.MainActivity
+Launch result   : activity started; am -W reported a timeout while waiting,
+                  but dumpsys showed:
+                  topResumedActivity=ActivityRecord{... com.research.mbatest/.MainActivity ...}
+Application log : tag MbaTestDrone, all identities matched.
+
+Actual runtime log excerpt (from adb logcat):
+  I MbaTestDrone: MBA Test Drone
+  I MbaTestDrone: runtime inputs: x=1280685591 y=324505784
+  I MbaTestDrone: case 0: ... mbaBasic=1605191375 mbaComposed=1605191375
+                    mbaLiteral=1605191375 clean=1605191375 guarded=1605191375
+                    branchGuarded=1605191375
+  I MbaTestDrone: case 3: x=-12345 y=-6789 ... clean=-19134 (all equal)
+  I MbaTestDrone: case 4: x=-1 y=1 ... clean=0 (all equal)
+  I MbaTestDrone: case 7: x=2147483647 y=1 ... clean=-2147483648
+  I MbaTestDrone: case 8: x=-2147483648 y=-1 ... clean=2147483647
+  I MbaTestDrone: checksum=0
+  I MbaTestDrone: all_mba_identities_match=true
+
+This confirms installation, process launch, execution of every MBA method,
+and exact 32-bit equality with the clean x+y control for all test cases.
+
+7. RAW DEX OPCODE FEATURES (MEASURED, NOT A PIPELINE SCORE)
+------------------------------------------------------------------------------
+The following counts are real counts from the compiled classes2.dex. They
+are provided so the APK can be compared against your screening thresholds
+once run_pipeline_FINAL_v3_corrected.py is available.
+
+method                   XOR AND  OR ADD SUB NOT MUL SHL SHR USHR BRANCH
+mbaAddBasic                1   1   0   1   0   0   1   0   0    0      0
+mbaComposed                4   3   3   1   1   2   0   2   1    1      0
+mbaAddLiteralNeutral       4   3   3   2   0   2   1   0   0    0      0
+cleanAdd                   0   0   0   1   0   0   0   0   0    0      0
+guardedAdd                 0   0   0   0   0   0   0   0   0    0      1
+mbaAddBranchGuarded        1   2   1   2   0   0   1   0   0    0      1
+runAll                     6   2   0   1   0   0   0   0   0    0      8
+
+Observations against the capability categories named in the task:
+  * mbaComposed contains every requested category in one method:
+    XOR=4, AND=3, OR=3, ADD=1, SUB=1, NOT=2, SHL=2, SHR=1, USHR=1.
+  * mbaAddBasic contains the exact catalogue form XOR + AND + MUL(2) + ADD.
+  * mbaAddLiteralNeutral contains literal xor-int/lit8 0, or-int/lit8 0,
+    and-int/lit8 -1, plus NOT, ADD, MUL for syntactic AST matching.
+  * cleanAdd contains only ADD, as intended for the clean control.
+  * mbaAddBranchGuarded contains if-eqz and MBA identities in both branches.
+  * guardedAdd contains if-eqz and calls both mbaComposed and mbaAddBasic.
+
+8. METHOD-LEVEL VS FINAL APK-LEVEL SCORES
+------------------------------------------------------------------------------
+Method-level pipeline suspiciousness score for each method : NOT COMPUTED
+Final APK-level pipeline score                              : NOT COMPUTED
+Confirmed MBA findings by the pipeline                      : NONE CLAIMED
+
+Reason: the pipeline implementation was not supplied. The two score levels
+are deliberately kept separate and are not inferred from opcode counts.
+Raw counts above are not a substitute for the pipeline score and must not be
+treated as confirmed detections.
+
+9. PIPELINE COMPATIBILITY NOTES AND POSSIBLE FALSE NEGATIVES
+------------------------------------------------------------------------------
+Because the exact pipeline was unavailable, these are structural notes, not
+claims about its actual output:
+
+  a) Branch-guard requirement: if your matcher only accepts an MBA
+     expression under a conditional branch, use mbaAddBranchGuarded or
+     guardedAdd. mbaAddBasic/mbaComposed/mbaAddLiteralNeutral are straight-
+     line and have no branch.
+  b) Minimal-method/opcode threshold: mbaAddBasic has only 5 instructions.
+     If the DEX screening step requires more instructions or more opcode
+     categories per method, it may be filtered before AST matching.
+     mbaComposed has 21 instructions and all requested opcode families.
+  c) Constant-neutral fields: mbaComposed reads volatile sZero/sOnes so the
+     Java/D8 compiler cannot fold the identity away. A purely syntactic AST
+     matcher may not know these fields are 0 and -1, so it may fail to
+     recognize mbaComposed unless it performs constant propagation.
+     mbaAddLiteralNeutral uses literal 0 and -1 and avoids this issue.
+  d) Subtraction: Java source "t - 0" compiled to add-int/lit8 v, v, 0,
+     not sub-int. The genuine sub-int opcode is present in mbaComposed as
+     sub-int/2addr (from "t - z"). Do not expect SUB in the literal variant.
+  e) NOT: Java "~(~t)" compiled to two not-int instructions (not xor -1),
+     which is present and counted above.
+  f) Multiple statements/basic blocks: mbaComposed and the literal variant
+     use local variables. A matcher that only accepts one return expression
+     should use mbaAddBasic, whose full body is three operations plus return.
+  g) Constant folding: no test inputs are compile-time constants in the
+     MBA methods. MainActivity derives x/y from System.nanoTime() and PID,
+     and runAll also uses constants only as call arguments, so the compiler
+     cannot collapse the MBA bodies.
+  h) Multidex: the MBA code is in classes2.dex, not classes.dex. A pipeline
+     that inspects only classes.dex will miss every MBA method. This is a
+     real false-negative risk for any single-DEX scanner.
+  i) Runtime-derived values do not change the DEX: the MBA instructions are
+     genuinely present in the installed APK, verified by dexdump and JADX.
+
+10. BUILD AND INSPECTION COMMANDS USED
+------------------------------------------------------------------------------
+  ./gradlew :app:assembleDebug
+  dexdump -d classes2.dex > classes2.dump
+  jadx -d jadx_out MBA_Test_Drone.apk
+  Androguard 4.1.4 AnalyzeAPK() for xrefs, method/opcode counting
+  apksigner verify --verbose --print-certs MBA_Test_Drone.apk
+  aapt dump badging MBA_Test_Drone.apk
+  adb install -r MBA_Test_Drone.apk
+  adb shell am start -W -n com.research.mbatest/.MainActivity
+
+11. DELIVERABLES
+------------------------------------------------------------------------------
+  MBA_Test_Drone.apk                    - compiled, signed, installable APK
+  MBA_Test_Drone_Source.zip             - complete Gradle/Android Studio project
+  MBA_APK_VALIDATION_REPORT.txt         - this report
+
+12. HONEST LIMITATIONS
+------------------------------------------------------------------------------
+  * Exact pipeline screening/suspiciousness/final scores were not produced
+    because run_pipeline_FINAL_v3_corrected.py was not available.
+  * No Triton/Z3 symbolic proof was run against the pipeline; the runtime
+    self-test and DEX inspection establish the identities and opcodes.
+  * The emulator ran with software CPU emulation because this WSL user
+    lacked permission to open /dev/kvm. Installation and launch succeeded.
+  * No claim is made that the APK guarantees a positive detection result.
+

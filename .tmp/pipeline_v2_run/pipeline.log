@@ -1,0 +1,8 @@
+2026-12-03 11:49:11,822 [INFO] setup plugin alembic.autogenerate.schemas
+2026-12-03 11:49:11,823 [INFO] setup plugin alembic.autogenerate.tables
+2026-12-03 11:49:11,823 [INFO] setup plugin alembic.autogenerate.types
+2026-12-03 11:49:11,823 [INFO] setup plugin alembic.autogenerate.constraints
+2026-12-03 11:49:11,823 [INFO] setup plugin alembic.autogenerate.defaults
+2026-12-03 11:49:11,824 [INFO] setup plugin alembic.autogenerate.comments
+2026-12-03 11:49:12,692 [INFO]     Screening: 18 methods scanned | 4 suspicious | 4 selected for deep Z3 analysis (22.22%) | avg_score=1.72 max_score=9
+2026-12-03 11:49:13,183 [INFO]     DEX diagnostics: methods=18 | with_source=18 | no_source=0 | with_consts=1 | if_instrs=9 | xor_bytecode=0 | fill_array=0

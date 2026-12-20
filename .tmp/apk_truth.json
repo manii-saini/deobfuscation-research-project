@@ -1,0 +1,1930 @@
+{
+  "apk": "C:\\Users\\manish saini\\Desktop\\APK\\MBA_Test_Drone.apk",
+  "apk_size": 16505,
+  "apk_sha256": "d5d87bb8674f5ad2d9aa575f973c6d9578e419994521f9a1fc07f9bd303f30d2",
+  "dex_entries": [
+    [
+      "classes.dex",
+      1836,
+      "063a1b92a8be14ba8746b2b7758c6404f676c7e7cd7af0bd8b4e148d1639d1dc"
+    ],
+    [
+      "classes2.dex",
+      4776,
+      "ba5b089b360c4f0d313b4a647781971f9ab92f3f87516e4fb1ab6a10eb66362c"
+    ]
+  ],
+  "method_count_with_code": 18,
+  "methods": [
+    {
+      "method": "Lcom/research/mbatest/R$drawable;-><init>",
+      "descriptor": "()V",
+      "access": "private constructor",
+      "blocks": 1,
+      "instruction_count": 2,
+      "instructions": [
+        {
+          "name": "invoke-direct",
+          "output": "v0, Ljava/lang/Object;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    private R$drawable()\n    {\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/R$id;-><init>",
+      "descriptor": "()V",
+      "access": "private constructor",
+      "blocks": 1,
+      "instruction_count": 2,
+      "instructions": [
+        {
+          "name": "invoke-direct",
+          "output": "v0, Ljava/lang/Object;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    private R$id()\n    {\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/R$layout;-><init>",
+      "descriptor": "()V",
+      "access": "private constructor",
+      "blocks": 1,
+      "instruction_count": 2,
+      "instructions": [
+        {
+          "name": "invoke-direct",
+          "output": "v0, Ljava/lang/Object;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    private R$layout()\n    {\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/R$string;-><init>",
+      "descriptor": "()V",
+      "access": "private constructor",
+      "blocks": 1,
+      "instruction_count": 2,
+      "instructions": [
+        {
+          "name": "invoke-direct",
+          "output": "v0, Ljava/lang/Object;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    private R$string()\n    {\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/R;-><init>",
+      "descriptor": "()V",
+      "access": "private constructor",
+      "blocks": 1,
+      "instruction_count": 2,
+      "instructions": [
+        {
+          "name": "invoke-direct",
+          "output": "v0, Ljava/lang/Object;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    private R()\n    {\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MainActivity;-><init>",
+      "descriptor": "()V",
+      "access": "public constructor",
+      "blocks": 1,
+      "instruction_count": 2,
+      "instructions": [
+        {
+          "name": "invoke-direct",
+          "output": "v0, Landroid/app/Activity;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    public MainActivity()\n    {\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MainActivity;->onCreate",
+      "descriptor": "(Landroid/os/Bundle;)V",
+      "access": "protected",
+      "blocks": 1,
+      "instruction_count": 26,
+      "instructions": [
+        {
+          "name": "invoke-super",
+          "output": "v6, v7, Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V",
+          "idx": null
+        },
+        {
+          "name": "sget",
+          "output": "v0, Lcom/research/mbatest/R$layout;->activity_main I",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v6, v0, Lcom/research/mbatest/MainActivity;->setContentView(I)V",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "Ljava/lang/System;->nanoTime()J",
+          "idx": null
+        },
+        {
+          "name": "move-result-wide",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "Landroid/os/Process;->myPid()I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v2",
+          "idx": null
+        },
+        {
+          "name": "int-to-long",
+          "output": "v2, v2",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v4, 32",
+          "idx": null
+        },
+        {
+          "name": "shl-long/2addr",
+          "output": "v2, v4",
+          "idx": null
+        },
+        {
+          "name": "xor-long/2addr",
+          "output": "v0, v2",
+          "idx": null
+        },
+        {
+          "name": "long-to-int",
+          "output": "v2, v0",
+          "idx": null
+        },
+        {
+          "name": "ushr-long",
+          "output": "v3, v0, v4",
+          "idx": null
+        },
+        {
+          "name": "long-to-int",
+          "output": "v3, v3",
+          "idx": null
+        },
+        {
+          "name": "const",
+          "output": "v4, 324508639",
+          "idx": null
+        },
+        {
+          "name": "xor-int/2addr",
+          "output": "v3, v4",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v2, v3, Lcom/research/mbatest/MbaTestDrone;->runAll(I I)Ljava/lang/String;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v4",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v5, \"MbaTestDrone\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v5, v4, Landroid/util/Log;->i(Ljava/lang/String; Ljava/lang/String;)I",
+          "idx": null
+        },
+        {
+          "name": "sget",
+          "output": "v5, Lcom/research/mbatest/R$id;->output I",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v6, v5, Lcom/research/mbatest/MainActivity;->findViewById(I)Landroid/view/View;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "check-cast",
+          "output": "v5, Landroid/widget/TextView;",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v4, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    protected void onCreate(android.os.Bundle p7)\n    {\n        super.onCreate(p7);\n        this.setContentView(com.research.mbatest.R$layout.activity_main);\n        long v0_1 = (System.nanoTime() ^ (((long) android.os.Process.myPid()) << 32));\n        String v4_1 = com.research.mbatest.MbaTestDrone.runAll(((int) v0_1), (((int) (v0_1 >> 32)) ^ 324508639));\n        android.util.Log.i(\"MbaTestDrone\", v4_1);\n        ((android.widget.TextView) this.findViewById(com.research.mbatest.R$id.output)).setText(v4_1);\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;-><clinit>",
+      "descriptor": "()V",
+      "access": "static constructor",
+      "blocks": 1,
+      "instruction_count": 15,
+      "instructions": [
+        {
+          "name": "invoke-static",
+          "output": "Ljava/lang/System;->nanoTime()J",
+          "idx": null
+        },
+        {
+          "name": "move-result-wide",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "Landroid/os/Process;->myPid()I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v2",
+          "idx": null
+        },
+        {
+          "name": "int-to-long",
+          "output": "v2, v2",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v4, 32",
+          "idx": null
+        },
+        {
+          "name": "shl-long/2addr",
+          "output": "v2, v4",
+          "idx": null
+        },
+        {
+          "name": "xor-long/2addr",
+          "output": "v0, v2",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v0, v1, Lcom/research/mbatest/MbaTestDrone;->deriveZero(J)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v2",
+          "idx": null
+        },
+        {
+          "name": "sput",
+          "output": "v2, Lcom/research/mbatest/MbaTestDrone;->sZero I",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v0, v1, Lcom/research/mbatest/MbaTestDrone;->deriveOnes(J)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v2",
+          "idx": null
+        },
+        {
+          "name": "sput",
+          "output": "v2, Lcom/research/mbatest/MbaTestDrone;->sOnes I",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    static MbaTestDrone()\n    {\n        long v0_1 = (System.nanoTime() ^ (((long) android.os.Process.myPid()) << 32));\n        com.research.mbatest.MbaTestDrone.sZero = com.research.mbatest.MbaTestDrone.deriveZero(v0_1);\n        com.research.mbatest.MbaTestDrone.sOnes = com.research.mbatest.MbaTestDrone.deriveOnes(v0_1);\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;-><init>",
+      "descriptor": "()V",
+      "access": "private constructor",
+      "blocks": 1,
+      "instruction_count": 2,
+      "instructions": [
+        {
+          "name": "invoke-direct",
+          "output": "v0, Ljava/lang/Object;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "return-void",
+          "output": "",
+          "idx": null
+        }
+      ],
+      "source": "\n    private MbaTestDrone()\n    {\n        return;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->cleanAdd",
+      "descriptor": "(I I)I",
+      "access": "public static",
+      "blocks": 1,
+      "instruction_count": 2,
+      "instructions": [
+        {
+          "name": "add-int",
+          "output": "v0, v1, v2",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v0",
+          "idx": null
+        }
+      ],
+      "source": "\n    public static int cleanAdd(int p1, int p2)\n    {\n        return (p1 + p2);\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->deriveOnes",
+      "descriptor": "(J)I",
+      "access": "private static",
+      "blocks": 1,
+      "instruction_count": 4,
+      "instructions": [
+        {
+          "name": "invoke-static",
+          "output": "v1, v2, Lcom/research/mbatest/MbaTestDrone;->deriveZero(J)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "not-int",
+          "output": "v0, v0",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v0",
+          "idx": null
+        }
+      ],
+      "source": "\n    private static int deriveOnes(long p1)\n    {\n        return (~ com.research.mbatest.MbaTestDrone.deriveZero(p1));\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->deriveZero",
+      "descriptor": "(J)I",
+      "access": "private static",
+      "blocks": 1,
+      "instruction_count": 4,
+      "instructions": [
+        {
+          "name": "const-wide/16",
+          "output": "v0, 0",
+          "idx": null
+        },
+        {
+          "name": "and-long/2addr",
+          "output": "v0, v2",
+          "idx": null
+        },
+        {
+          "name": "long-to-int",
+          "output": "v0, v0",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v0",
+          "idx": null
+        }
+      ],
+      "source": "\n    private static int deriveZero(long p2)\n    {\n        return ((int) (0 & p2));\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->guardedAdd",
+      "descriptor": "(I I Z)I",
+      "access": "public static",
+      "blocks": 3,
+      "instruction_count": 7,
+      "instructions": [
+        {
+          "name": "if-eqz",
+          "output": "v3, +007h",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v1, v2, Lcom/research/mbatest/MbaTestDrone;->mbaComposed(I I)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v1, v2, Lcom/research/mbatest/MbaTestDrone;->mbaAddBasic(I I)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v0",
+          "idx": null
+        }
+      ],
+      "source": "\n    public static int guardedAdd(int p1, int p2, boolean p3)\n    {\n        if (!p3) {\n            return com.research.mbatest.MbaTestDrone.mbaAddBasic(p1, p2);\n        } else {\n            return com.research.mbatest.MbaTestDrone.mbaComposed(p1, p2);\n        }\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->mbaAddBasic",
+      "descriptor": "(I I)I",
+      "access": "public static",
+      "blocks": 1,
+      "instruction_count": 5,
+      "instructions": [
+        {
+          "name": "xor-int",
+          "output": "v0, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "and-int",
+          "output": "v1, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "mul-int/lit8",
+          "output": "v1, v1, 2",
+          "idx": null
+        },
+        {
+          "name": "add-int/2addr",
+          "output": "v0, v1",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v0",
+          "idx": null
+        }
+      ],
+      "source": "\n    public static int mbaAddBasic(int p2, int p3)\n    {\n        return ((p2 ^ p3) + ((p2 & p3) * 2));\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->mbaAddBranchGuarded",
+      "descriptor": "(I I Z)I",
+      "access": "public static",
+      "blocks": 4,
+      "instruction_count": 10,
+      "instructions": [
+        {
+          "name": "if-eqz",
+          "output": "v4, +00ah",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v0, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "and-int",
+          "output": "v1, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "mul-int/lit8",
+          "output": "v1, v1, 2",
+          "idx": null
+        },
+        {
+          "name": "add-int/2addr",
+          "output": "v0, v1",
+          "idx": null
+        },
+        {
+          "name": "goto",
+          "output": "+6h",
+          "idx": null
+        },
+        {
+          "name": "or-int",
+          "output": "v0, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "and-int",
+          "output": "v1, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "add-int/2addr",
+          "output": "v0, v1",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v0",
+          "idx": null
+        }
+      ],
+      "source": "\n    public static int mbaAddBranchGuarded(int p2, int p3, boolean p4)\n    {\n        int v0_1;\n        if (!p4) {\n            v0_1 = ((p2 | p3) + (p2 & p3));\n        } else {\n            v0_1 = ((p2 ^ p3) + ((p2 & p3) * 2));\n        }\n        return v0_1;\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->mbaAddLiteralNeutral",
+      "descriptor": "(I I)I",
+      "access": "public static",
+      "blocks": 1,
+      "instruction_count": 16,
+      "instructions": [
+        {
+          "name": "xor-int/lit8",
+          "output": "v0, v5, 0",
+          "idx": null
+        },
+        {
+          "name": "or-int/lit8",
+          "output": "v0, v0, 0",
+          "idx": null
+        },
+        {
+          "name": "or-int/lit8",
+          "output": "v1, v6, 0",
+          "idx": null
+        },
+        {
+          "name": "xor-int/lit8",
+          "output": "v1, v1, 0",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v2, v0, v1",
+          "idx": null
+        },
+        {
+          "name": "and-int",
+          "output": "v3, v0, v1",
+          "idx": null
+        },
+        {
+          "name": "and-int/lit8",
+          "output": "v3, v3, -1",
+          "idx": null
+        },
+        {
+          "name": "mul-int/lit8",
+          "output": "v3, v3, 2",
+          "idx": null
+        },
+        {
+          "name": "add-int/2addr",
+          "output": "v2, v3",
+          "idx": null
+        },
+        {
+          "name": "xor-int/lit8",
+          "output": "v3, v2, 0",
+          "idx": null
+        },
+        {
+          "name": "or-int/lit8",
+          "output": "v3, v3, 0",
+          "idx": null
+        },
+        {
+          "name": "and-int/lit8",
+          "output": "v3, v3, -1",
+          "idx": null
+        },
+        {
+          "name": "not-int",
+          "output": "v4, v3",
+          "idx": null
+        },
+        {
+          "name": "not-int",
+          "output": "v3, v4",
+          "idx": null
+        },
+        {
+          "name": "add-int/lit8",
+          "output": "v4, v3, 0",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v4",
+          "idx": null
+        }
+      ],
+      "source": "\n    public static int mbaAddLiteralNeutral(int p5, int p6)\n    {\n        int v0_1 = ((p5 ^ 0) | 0);\n        int v1_1 = ((p6 | 0) ^ 0);\n        return ((~ (~ (((((v0_1 ^ v1_1) + (((v0_1 & v1_1) & -1) * 2)) ^ 0) | 0) & -1))) + 0);\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->mbaComposed",
+      "descriptor": "(I I)I",
+      "access": "public static",
+      "blocks": 1,
+      "instruction_count": 21,
+      "instructions": [
+        {
+          "name": "sget",
+          "output": "v0, Lcom/research/mbatest/MbaTestDrone;->sZero I",
+          "idx": null
+        },
+        {
+          "name": "sget",
+          "output": "v1, Lcom/research/mbatest/MbaTestDrone;->sOnes I",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v2, v9, v0",
+          "idx": null
+        },
+        {
+          "name": "or-int/2addr",
+          "output": "v2, v0",
+          "idx": null
+        },
+        {
+          "name": "or-int",
+          "output": "v3, v10, v0",
+          "idx": null
+        },
+        {
+          "name": "xor-int/2addr",
+          "output": "v3, v0",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v4, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "and-int",
+          "output": "v5, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "and-int/2addr",
+          "output": "v5, v1",
+          "idx": null
+        },
+        {
+          "name": "shl-int/lit8",
+          "output": "v6, v5, 1",
+          "idx": null
+        },
+        {
+          "name": "add-int/2addr",
+          "output": "v6, v4",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v7, v6, v0",
+          "idx": null
+        },
+        {
+          "name": "or-int/2addr",
+          "output": "v7, v0",
+          "idx": null
+        },
+        {
+          "name": "and-int/2addr",
+          "output": "v7, v1",
+          "idx": null
+        },
+        {
+          "name": "shl-int/2addr",
+          "output": "v7, v0",
+          "idx": null
+        },
+        {
+          "name": "shr-int/2addr",
+          "output": "v7, v0",
+          "idx": null
+        },
+        {
+          "name": "ushr-int/2addr",
+          "output": "v7, v0",
+          "idx": null
+        },
+        {
+          "name": "sub-int/2addr",
+          "output": "v7, v0",
+          "idx": null
+        },
+        {
+          "name": "not-int",
+          "output": "v8, v7",
+          "idx": null
+        },
+        {
+          "name": "not-int",
+          "output": "v7, v8",
+          "idx": null
+        },
+        {
+          "name": "return",
+          "output": "v7",
+          "idx": null
+        }
+      ],
+      "source": "\n    public static int mbaComposed(int p9, int p10)\n    {\n        int v0 = com.research.mbatest.MbaTestDrone.sZero;\n        int v1 = com.research.mbatest.MbaTestDrone.sOnes;\n        int v2_1 = ((p9 ^ v0) | v0);\n        int v3_1 = ((p10 | v0) ^ v0);\n        return (~ (~ (((((((((((v2_1 & v3_1) & v1) << 1) + (v2_1 ^ v3_1)) ^ v0) | v0) & v1) << v0) >> v0) >> v0) - v0)));\n    }\n"
+    },
+    {
+      "method": "Lcom/research/mbatest/MbaTestDrone;->runAll",
+      "descriptor": "(I I)Ljava/lang/String;",
+      "access": "public static",
+      "blocks": 15,
+      "instruction_count": 222,
+      "instructions": [
+        {
+          "name": "filled-new-array/range",
+          "output": "v20 ... v21, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, 11",
+          "idx": null
+        },
+        {
+          "name": "new-array",
+          "output": "v2, v1, [[I",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v3, 0",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v0, v2, v3",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v0, 7",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v0, v1, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v1",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v4, 1",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v1, v2, v4",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, 42",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v5, 100",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v1, v5, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v1",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v5, 2",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v1, v2, v5",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, -12345",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v5, -6789",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v1, v5, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v1",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v5, 3",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v1, v2, v5",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v1, -1",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v1, v4, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v6, 4",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v5, v2, v6",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v3, v3, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v6, 5",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v5, v2, v6",
+          "idx": null
+        },
+        {
+          "name": "const",
+          "output": "v5, 2147483647",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v3, v5, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v6",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v7, 6",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v6, v2, v7",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v5, v4, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v5, v2, v0",
+          "idx": null
+        },
+        {
+          "name": "const/high16",
+          "output": "v0, -2147483648",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v0, v1, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, 8",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v0, v2, v1",
+          "idx": null
+        },
+        {
+          "name": "const",
+          "output": "v0, 1515870810",
+          "idx": null
+        },
+        {
+          "name": "const",
+          "output": "v1, -1515870811",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v0, v1, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, 9",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v0, v2, v1",
+          "idx": null
+        },
+        {
+          "name": "const/high16",
+          "output": "v0, 1073741824",
+          "idx": null
+        },
+        {
+          "name": "filled-new-array",
+          "output": "v0, v0, [I",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, 10",
+          "idx": null
+        },
+        {
+          "name": "aput-object",
+          "output": "v0, v2, v1",
+          "idx": null
+        },
+        {
+          "name": "move-object",
+          "output": "v0, v2",
+          "idx": null
+        },
+        {
+          "name": "new-instance",
+          "output": "v2, Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "invoke-direct",
+          "output": "v2, Ljava/lang/StringBuilder;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v5, \"MBA Test Drone\n\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v5, \"runtime inputs: x=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "move/from16",
+          "output": "v6, v20",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v6, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v7, \" y=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "move/from16",
+          "output": "v8, v21",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v8, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v1, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v5, 0",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v9, 0",
+          "idx": null
+        },
+        {
+          "name": "array-length",
+          "output": "v10, v0",
+          "idx": null
+        },
+        {
+          "name": "if-ge",
+          "output": "v9, v10, +105h",
+          "idx": null
+        },
+        {
+          "name": "aget-object",
+          "output": "v10, v0, v9",
+          "idx": null
+        },
+        {
+          "name": "aget",
+          "output": "v10, v10, v3",
+          "idx": null
+        },
+        {
+          "name": "aget-object",
+          "output": "v11, v0, v9",
+          "idx": null
+        },
+        {
+          "name": "aget",
+          "output": "v11, v11, v4",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v10, v11, Lcom/research/mbatest/MbaTestDrone;->mbaAddBasic(I I)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v12",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v10, v11, Lcom/research/mbatest/MbaTestDrone;->mbaComposed(I I)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v13",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v10, v11, Lcom/research/mbatest/MbaTestDrone;->mbaAddLiteralNeutral(I I)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v14",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v10, v11, Lcom/research/mbatest/MbaTestDrone;->cleanAdd(I I)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v15",
+          "idx": null
+        },
+        {
+          "name": "and-int/lit8",
+          "output": "v16, v9, 1",
+          "idx": null
+        },
+        {
+          "name": "if-nez",
+          "output": "v16, +003h",
+          "idx": null
+        },
+        {
+          "name": "move",
+          "output": "v3, v4",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v10, v11, v3, Lcom/research/mbatest/MbaTestDrone;->guardedAdd(I I Z)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v3",
+          "idx": null
+        },
+        {
+          "name": "and-int/lit8",
+          "output": "v17, v9, 1",
+          "idx": null
+        },
+        {
+          "name": "if-nez",
+          "output": "v17, +003h",
+          "idx": null
+        },
+        {
+          "name": "goto",
+          "output": "+2h",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v4, 0",
+          "idx": null
+        },
+        {
+          "name": "invoke-static",
+          "output": "v10, v11, v4, Lcom/research/mbatest/MbaTestDrone;->mbaAddBranchGuarded(I I Z)I",
+          "idx": null
+        },
+        {
+          "name": "move-result",
+          "output": "v4",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v1, \" clean=\"",
+          "idx": null
+        },
+        {
+          "name": "move-object/from16",
+          "output": "v18, v0",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v0, \" branchGuarded=\"",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v6, \" guarded=\"",
+          "idx": null
+        },
+        {
+          "name": "if-ne",
+          "output": "v12, v15, +07fh",
+          "idx": null
+        },
+        {
+          "name": "if-ne",
+          "output": "v13, v15, +07dh",
+          "idx": null
+        },
+        {
+          "name": "if-ne",
+          "output": "v14, v15, +07bh",
+          "idx": null
+        },
+        {
+          "name": "if-ne",
+          "output": "v3, v15, +079h",
+          "idx": null
+        },
+        {
+          "name": "if-ne",
+          "output": "v4, v15, +077h",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v19, v12, v13",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v19, v19, v14",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v19, v19, v15",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v19, v19, v3",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v19, v19, v4",
+          "idx": null
+        },
+        {
+          "name": "xor-int",
+          "output": "v5, v5, v19",
+          "idx": null
+        },
+        {
+          "name": "move/from16",
+          "output": "v19, v5",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v5, \"case \"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v2, v5, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v9, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v8, \": x=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v8, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v10, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v7, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v11, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v8, \" mbaBasic=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v8, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v12, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v8, \" mbaComposed=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v8, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v13, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v8, \" mbaLiteral=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v8, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v14, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v5",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v5, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v1",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v1, v15, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v1",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v1, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v1",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v1, v3, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v1",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v1, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v0, v4, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, 10",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v0, v1, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "add-int/lit8",
+          "output": "v9, v9, 1",
+          "idx": null
+        },
+        {
+          "name": "move/from16",
+          "output": "v6, v20",
+          "idx": null
+        },
+        {
+          "name": "move/from16",
+          "output": "v8, v21",
+          "idx": null
+        },
+        {
+          "name": "move-object/from16",
+          "output": "v0, v18",
+          "idx": null
+        },
+        {
+          "name": "move/from16",
+          "output": "v5, v19",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, 10",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v3, 0",
+          "idx": null
+        },
+        {
+          "name": "const/4",
+          "output": "v4, 1",
+          "idx": null
+        },
+        {
+          "name": "goto/16",
+          "output": "-0b3h",
+          "idx": null
+        },
+        {
+          "name": "new-instance",
+          "output": "v7, Ljava/lang/IllegalStateException;",
+          "idx": null
+        },
+        {
+          "name": "new-instance",
+          "output": "v8, Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "invoke-direct",
+          "output": "v8, Ljava/lang/StringBuilder;-><init>()V",
+          "idx": null
+        },
+        {
+          "name": "move/from16",
+          "output": "v16, v10",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v10, \"MBA identity mismatch at case \"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v10, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v8",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v9, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v8",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v10, \": basic=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v10, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v8",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v12, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v8",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v10, \" composed=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v10, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v8",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v13, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v8",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v10, \" literal=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v10, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v8",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v14, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v8",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v8, v6, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v6",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v6, v3, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v6",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v6, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v0, v4, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v0, v1, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v0, v15, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v0, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-direct",
+          "output": "v7, v0, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V",
+          "idx": null
+        },
+        {
+          "name": "throw",
+          "output": "v7",
+          "idx": null
+        },
+        {
+          "name": "move-object/from16",
+          "output": "v18, v0",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v0, \"checksum=\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v2, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v0, v5, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "const/16",
+          "output": "v1, 10",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v0, v1, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "const-string",
+          "output": "v0, \"all_mba_identities_match=true\n\"",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v2, v0, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;",
+          "idx": null
+        },
+        {
+          "name": "invoke-virtual",
+          "output": "v2, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;",
+          "idx": null
+        },
+        {
+          "name": "move-result-object",
+          "output": "v0",
+          "idx": null
+        },
+        {
+          "name": "return-object",
+          "output": "v0",
+          "idx": null
+        }
+      ],
+      "source": "\n    public static String runAll(int p20, int p21)\n    {\n        StringBuilder v2_0 = new int[][11];\n        int v3_0 = 0;\n        v2_0[0] = new int[] {p20, p21});\n        int v4_0 = 1;\n        v2_0[1] = new int[] {7, 11});\n        v2_0[2] = new int[] {42, 100});\n        v2_0[3] = new int[] {-12345, -6789});\n        v2_0[4] = new int[] {-1, 1});\n        v2_0[5] = new int[] {0, 0});\n        v2_0[6] = new int[] {0, 2147483647});\n        v2_0[7] = new int[] {2147483647, 1});\n        v2_0[8] = new int[] {-2147483648, -1});\n        v2_0[9] = new int[] {1515870810, -1515870811});\n        v2_0[10] = new int[] {1073741824, 1073741824});\n        String v0_9 = v2_0;\n        StringBuilder v2_2 = new StringBuilder();\n        v2_2.append(\"MBA Test Drone\\n\");\n        v2_2.append(\"runtime inputs: x=\").append(p20).append(\" y=\").append(p21).append(10);\n        int v5_18 = 0;\n        int v9 = 0;\n        while (v9 < v0_9.length) {\n            String v10_6 = v0_9[v9][v3_0];\n            int v11_1 = v0_9[v9][v4_0];\n            int v12 = com.research.mbatest.MbaTestDrone.mbaAddBasic(v10_6, v11_1);\n            int v13 = com.research.mbatest.MbaTestDrone.mbaComposed(v10_6, v11_1);\n            int v14 = com.research.mbatest.MbaTestDrone.mbaAddLiteralNeutral(v10_6, v11_1);\n            int v15 = com.research.mbatest.MbaTestDrone.cleanAdd(v10_6, v11_1);\n            if ((v9 & 1) == 0) {\n                v3_0 = v4_0;\n            }\n            int v3_1 = com.research.mbatest.MbaTestDrone.guardedAdd(v10_6, v11_1, v3_0);\n            if ((v9 & 1) != 0) {\n                v4_0 = 0;\n            }\n            int v4_1 = com.research.mbatest.MbaTestDrone.mbaAddBranchGuarded(v10_6, v11_1, v4_0);\n            String v18 = v0_9;\n            if ((v12 != v15) || ((v13 != v15) || ((v14 != v15) || ((v3_1 != v15) || (v4_1 != v15))))) {\n                throw new IllegalStateException(new StringBuilder().append(\"MBA identity mismatch at case \").append(v9).append(\": basic=\").append(v12).append(\" composed=\").append(v13).append(\" literal=\").append(v14).append(\" guarded=\").append(v3_1).append(\" branchGuarded=\").append(v4_1).append(\" clean=\").append(v15).toString());\n            } else {\n                int v19_5 = (v5_18 ^ (((((v12 ^ v13) ^ v14) ^ v15) ^ v3_1) ^ v4_1));\n                v2_2.append(\"case \").append(v9).append(\": x=\").append(v10_6).append(\" y=\").append(v11_1).append(\" mbaBasic=\").append(v12).append(\" mbaComposed=\").append(v13).append(\" mbaLiteral=\").append(v14).append(\" clean=\").append(v15).append(\" guarded=\").append(v3_1).append(\" branchGuarded=\").append(v4_1).append(10);\n                v9++;\n                int v8 = p21;\n                v0_9 = v18;\n                v5_18 = v19_5;\n                v3_0 = 0;\n                v4_0 = 1;\n            }\n        }\n        v2_2.append(\"checksum=\").append(v5_18).append(10);\n        v2_2.append(\"all_mba_identities_match=true\\n\");\n        return v2_2.toString();\n    }\n"
+    }
+  ]
+}
